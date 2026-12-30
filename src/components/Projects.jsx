@@ -62,7 +62,8 @@ import { FaGithub } from "react-icons/fa";
           "Time Series Analysis"
         ],
         icon: Activity,
-        github: "https://github.com/dlopez0008"
+        github: "https://github.com/dlopez0008",
+        demo: "https://dlopez0008.github.io/capstone/doc/blogpost.html"
       }
     ];
   
